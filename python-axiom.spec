@@ -7,7 +7,7 @@ Version:	0.9.0
 Release:	3
 Group:		Development/Python 
 License:	BSD
-Url:		https://www.divmod.org/trac/wiki/DivmodAxiom
+Url:		https://github.com/twisted/axiom
 Source:		https://github.com/twisted/axiom/archive/refs/heads/master.tar.gz
 BuildArch:	noarch
 BuildRequires:	python%{pyver}dist(epsilon)
